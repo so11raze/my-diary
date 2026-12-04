@@ -1,5 +1,5 @@
 // ВАЖНО: после деплоя бэкенда на Render замените этот адрес
-const API_URL = 'http://127.0.0.1:5000';
+const API_URL = 'https://my-diary-api-ynmx.onrender.com';
 
 // ---------- Вспомогательные ----------
 function showMessage(elId, msg, isError = true) {
