@@ -1,0 +1,14 @@
+CREATE TABLE students (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    full_name VARCHAR(100) NOT NULL,
+    class_name VARCHAR(20) NOT NULL
+);
+
+CREATE TABLE grades (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    subject VARCHAR(50) NOT NULL,
+    value INTEGER NOT NULL CHECK(value BETWEEN 1 AND 5),
+    date VARCHAR(10) NOT NULL,
+    student_id INTEGER NOT NULL,
+    FOREIGN KEY (student_id) REFERENCES students(id) ON DELETE CASCADE
+);
